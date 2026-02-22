@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "infectedrealms",
+  "version": "${version}",
+  "name": "Infected Realms",
+  "description": "RPG Infection Survival Mod",
+  "authors": ["E78x69"],
+  "contact": {
+    "homepage": "https://example.com"
+  },
+  "license": "MIT",
+  "icon": "assets/infectedrealms/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.infectedrealms.InfectedRealms"],
+    "client": ["com.infectedrealms.client.InfectedRealmsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
